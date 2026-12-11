@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Tacitus Dave: aspiring SOC analyst and full-stack developer">
+  <img src="./tacitus-dave-header-green.svg" width="100%" alt="Tacitus Dave: aspiring SOC analyst and full-stack developer">
 </p>
 
 ## 👋 Hi, I’m Tacitus
