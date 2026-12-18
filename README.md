@@ -15,7 +15,7 @@ building   : web and mobile apps
 
 ## 🛡️ Cybersecurity
 
-**Hands-on**
+**Hands On**
 
 <p>
   <img alt="Bash scripting" src="https://img.shields.io/badge/Bash_scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white">
@@ -31,7 +31,7 @@ building   : web and mobile apps
 
 ## 💻 Development
 
-**Web and mobile**
+**Web & Mobile**
 
 <p>
 <!-- Core Web -->
