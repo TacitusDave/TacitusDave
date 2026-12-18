@@ -20,11 +20,6 @@ building   : web and mobile apps
 <p>
   <img alt="Bash scripting" src="https://img.shields.io/badge/Bash_scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white">
   <img alt="Cisco Packet Tracer" src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-</p>
-
-**Currently learning**
-
-<p>
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white">
   <img alt="Nmap" src="https://img.shields.io/badge/Nmap-4B2E83?style=for-the-badge">
   <img alt="Splunk Enterprise" src="https://img.shields.io/badge/Splunk_Enterprise-000000?style=for-the-badge&logo=splunk&logoColor=white">
