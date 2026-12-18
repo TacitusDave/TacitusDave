@@ -80,6 +80,7 @@ building   : web and mobile apps
       In Progress
     </td>
     <td align="center" width="200">
+      <img src="./comptia-cysa-plus.png" width="120" alt="CompTIA CySA+ certification badge"><br>
       <b>CompTIA CySA+</b><br>
       Planned
     </td>
