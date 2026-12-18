@@ -67,12 +67,23 @@ building   : web and mobile apps
 </p>
 
 ## 🎓 Certification roadmap
-
-| Certification | Status |
-|:--|:--|
-| CompTIA Network+ | 🟡 In progress |
-| CompTIA Security+ | ⚪ Next |
-| CompTIA CySA+ | ⚪ Planned |
+<table>
+  <tr>
+    <td align="center" width="200">
+      <img src="./comptia-network-plus.png" width="120" alt="CompTIA Network+ certification badge"><br>
+      <b>CompTIA Network+</b><br>
+      🟡 In progress
+    </td>
+    <td align="center" width="200">
+      <b>CompTIA Security+</b><br>
+      ⚪ Next
+    </td>
+    <td align="center" width="200">
+      <b>CompTIA CySA+</b><br>
+      ⚪ Planned
+    </td>
+  </tr>
+</table>
 
 ---
 
