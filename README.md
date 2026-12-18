@@ -75,6 +75,7 @@ building   : web and mobile apps
       Certified
     </td>
     <td align="center" width="200">
+      <img src="./comptia-security-plus.png" width="120" alt="CompTIA Security+ certification badge"><br>
       <b>CompTIA Security+</b><br>
       ⚪ In Progress
     </td>
