@@ -66,17 +66,17 @@ building   : web and mobile apps
   <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge">
 </p>
 
-## 🎓 Certification roadmap
+## 🎓 Certifications
 <table>
   <tr>
     <td align="center" width="200">
       <img src="./comptia-network-plus.png" width="120" alt="CompTIA Network+ certification badge"><br>
       <b>CompTIA Network+</b><br>
-      🟡 In progress
+      Certified
     </td>
     <td align="center" width="200">
       <b>CompTIA Security+</b><br>
-      ⚪ Next
+      ⚪ In Progress
     </td>
     <td align="center" width="200">
       <b>CompTIA CySA+</b><br>
