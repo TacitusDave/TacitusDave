@@ -30,7 +30,7 @@ text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#DCE5DC}
 <text x="60" y="226" font-size="82" font-weight="800" letter-spacing="-2">Tacitus Dave</text>
 <text x="64" y="268" font-size="24" opacity=".8">I defend systems, and I build them too.</text>
 <text class="m" x="64" y="320" font-size="26" style="fill:#527A5A">&gt;</text>
-<text class="r" style="animation-delay:0s" x="96" y="320">Aspiring SOC analyst</text><text class="r" style="animation-delay:3s" x="96" y="320">Full-stack DevOps</text></text>
+<text class="r" style="animation-delay:0s" x="96" y="320">Aspiring SOC analyst</text><text class="r" style="animation-delay:3s" x="96" y="320">Full-stack DevOps</text>
 <rect x="64" y="356" width="560" height="4" rx="2" fill="url(#g)"/>
 <text x="64" y="402" font-size="19" opacity=".65">Currently Undergoing CompTIA Network+</text>
 <rect y="452" width="1200" height="8" fill="url(#g)"/>
