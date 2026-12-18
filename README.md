@@ -77,11 +77,11 @@ building   : web and mobile apps
     <td align="center" width="200">
       <img src="./comptia-security-plus.png" width="120" alt="CompTIA Security+ certification badge"><br>
       <b>CompTIA Security+</b><br>
-      ⚪ In Progress
+      In Progress
     </td>
     <td align="center" width="200">
       <b>CompTIA CySA+</b><br>
-      ⚪ Planned
+      Planned
     </td>
   </tr>
 </table>
