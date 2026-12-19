@@ -4,7 +4,7 @@
 
 ## 👋 Hi, I’m Tacitus Dave
 
-**Cyber SOC Analyst** & **Full-stack DevOps** who builds websites, apps and the systems behind them.
+**SOC Analyst** & **Full-stack DevOps** who builds websites, apps and the systems behind them.
 Knowing how things are built helps me think about how to protect them.
 
 Check out some of my work below...
