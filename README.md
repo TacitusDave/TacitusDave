@@ -8,7 +8,7 @@
 Knowing how things are built helps me think about how to protect them.
 
 Check out some of my work below...
-Please don't forget to drop a follow and a star on any repo that was helpful.
+Please don't forget to drop a follow (❣️) and a star (🌟) on any repo that was helpful.
 
 ```bash
 tacitus@soc:~$ cat intro.txt
@@ -16,7 +16,8 @@ studying   : CompTIA Network+
 practising : Wireshark, Nmap, Splunk, Burp Suite, IDA Pro
 building   : web and mobile apps
 ```
-## Cybersecurity
+
+## 🔐 Cybersecurity
 **Hands On Skillsets**
 
 **Security Tools & Scripting**
