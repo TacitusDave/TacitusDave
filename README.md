@@ -6,11 +6,11 @@
 **Aspiring SOC Analyst | Full-Stack Developer**
 
 I build web and mobile applications, explore the infrastructure behind them, and develop the skills to secure the systems that power them.
-My interests sit at the intersection of software engineering and cybersecurity — understanding how systems are built, how they communicate, how they fail, and how to defend them.
+My interests sit at the intersection of full-stack development and cybersecurity, understanding how systems are built, how they communicate, how they fail, and how to defend them.
 I'm currently working towards a career in Security Operations, with a growing focus on threat hunting, detection engineering, digital forensics, and incident response.
 If you find something useful here, feel free to follow along and leave a star on the repositories you find valuable.
 
-``bash
+```bash
 tacitus@soc:~$ cat intro.txt
 
 studying   : CompTIA Network+
@@ -19,7 +19,7 @@ exploring  : Threat Hunting, Detection Engineering, DFIR
 building   : Web applications, mobile apps, security labs
 
 tacitus@soc:~$
-``
+```
 
 ## 🔐 Cybersecurity
 **Security Tools & Areas of Focus**
