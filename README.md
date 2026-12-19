@@ -16,9 +16,10 @@ studying   : CompTIA Network+
 practising : Wireshark, Nmap, Splunk, Burp Suite, IDA Pro
 building   : web and mobile apps
 ```
+## Cybersecurity
+**Hands On Skillsets**
 
-01. Security Tools & Scripting
-
+**Security Tools & Scripting**
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img alt="Bash" src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
@@ -29,7 +30,7 @@ building   : web and mobile apps
   <img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
 </p>
 
-02. SIEM & Security Operations
+**SIEM & Security Operations**
 
 <p>
   <img alt="Splunk Enterprise" src="https://img.shields.io/badge/Splunk_Enterprise-000000?style=for-the-badge&logo=splunk&logoColor=white">
@@ -38,8 +39,7 @@ building   : web and mobile apps
   <img alt="IBM QRadar" src="https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white">
 </p>
 
-03. Advanced SOC Operations & Threat Hunting
-
+**Advanced SOC Operations & Threat Hunting**
 <p>
   <img alt="Threat Hunting" src="https://img.shields.io/badge/Threat_Hunting-315B3D?style=for-the-badge">
   <img alt="Threat Detection" src="https://img.shields.io/badge/Threat_Detection-315B3D?style=for-the-badge">
@@ -53,8 +53,7 @@ building   : web and mobile apps
   <img alt="Log Analysis" src="https://img.shields.io/badge/Log_Analysis-315B3D?style=for-the-badge">
 </p>
 
-04. Endpoint Detection & Response (EDR/XDR)
-
+**Endpoint Detection & Response (EDR/XDR)**
 <p>
   <img alt="CrowdStrike Falcon" src="https://img.shields.io/badge/CrowdStrike_Falcon-E01F27?style=for-the-badge&logo=crowdstrike&logoColor=white">
   <img alt="Microsoft Defender" src="https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoftdefender&logoColor=white">
@@ -63,8 +62,7 @@ building   : web and mobile apps
   <img alt="Velociraptor" src="https://img.shields.io/badge/Velociraptor-315B3D?style=for-the-badge">
 </p>
 
-05. Digital Forensics & Incident Response (DFIR)
-
+**Digital Forensics & Incident Response (DFIR)**
 <p>
   <img alt="Volatility" src="https://img.shields.io/badge/Volatility-315B3D?style=for-the-badge">
   <img alt="Autopsy" src="https://img.shields.io/badge/Autopsy-333333?style=for-the-badge">
@@ -72,8 +70,7 @@ building   : web and mobile apps
   <img alt="Memory Forensics" src="https://img.shields.io/badge/Memory_Forensics-315B3D?style=for-the-badge">
 </p>
 
-06. Malware Analysis & Reverse Engineering
-
+**Malware Analysis & Reverse Engineering**
 <p>
   <img alt="IDA Pro" src="https://img.shields.io/badge/IDA_Pro-B83280?style=for-the-badge">
   <img alt="Ghidra" src="https://img.shields.io/badge/Ghidra-CC0000?style=for-the-badge">
@@ -83,12 +80,20 @@ building   : web and mobile apps
   <img alt="Reverse Engineering" src="https://img.shields.io/badge/Reverse_Engineering-315B3D?style=for-the-badge">
 </p>
 
-07. Detection Engineering & Security Frameworks
+**Detection Engineering & Security Frameworks**
+<p>
+  <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge">   
+  <img alt="Sigma Rules" src="https://img.shields.io/badge/Sigma_Rules-315B3D?style=for-the-badge">    
+  <img alt="YARA Rules" src="https://img.shields.io/badge/YARA_Rules-315B3D?style=for-the-badge">   <img alt="Suricata" src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge">
+  <img alt="Snort" src="https://img.shields.io/badge/Snort-FFCC00?style=for-the-badge">
+  <img alt="Zeek" src="https://img.shields.io/badge/Zeek-315B3D?style=for-the-badge"> 
+  <img alt="KQL" src="https://img.shields.io/badge/KQL-0078D4?style=for-the-badge">   
+  <img alt="SPL" src="https://img.shields.io/badge/SPL-000000?style=for-the-badge"> 
+  <img alt="NIST Cybersecurity Framework" src="https://img.shields.io/badge/NIST_CSF-315B3D?style=for-the-badge">  
+  <img alt="STIX TAXII" src="https://img.shields.io/badge/STIX%2FTAXII-315B3D?style=for-the-badge">
+</p>
 
-<p>   <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge">   <img alt="Sigma Rules" src="https://img.shields.io/badge/Sigma_Rules-315B3D?style=for-the-badge">   <img alt="YARA Rules" src="https://img.shields.io/badge/YARA_Rules-315B3D?style=for-the-badge">   <img alt="Suricata" src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge">   <img alt="Snort" src="https://img.shields.io/badge/Snort-FFCC00?style=for-the-badge">   <img alt="Zeek" src="https://img.shields.io/badge/Zeek-315B3D?style=for-the-badge">   <img alt="KQL" src="https://img.shields.io/badge/KQL-0078D4?style=for-the-badge">   <img alt="SPL" src="https://img.shields.io/badge/SPL-000000?style=for-the-badge">   <img alt="NIST Cybersecurity Framework" src="https://img.shields.io/badge/NIST_CSF-315B3D?style=for-the-badge">   <img alt="STIX TAXII" src="https://img.shields.io/badge/STIX%2FTAXII-315B3D?style=for-the-badge"> </p>
-
-08. Cloud, Network & Infrastructure Security
-
+**Cloud, Network & Infrastructure Security**
 <p>
   <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
   <img alt="AWS Security" src="https://img.shields.io/badge/AWS_Security-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
@@ -99,6 +104,7 @@ building   : web and mobile apps
   <img alt="Identity & Access Management" src="https://img.shields.io/badge/IAM-315B3D?style=for-the-badge">
   <img alt="Zero Trust" src="https://img.shields.io/badge/Zero_Trust-315B3D?style=for-the-badge">
 </p>
+
 
 ## 💻 Development
 
