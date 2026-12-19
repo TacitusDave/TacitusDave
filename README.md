@@ -2,12 +2,12 @@
   <img src="./tacitus-dave-header-green.svg" width="100%" alt="Tacitus Dave: aspiring SOC analyst and full-stack developer">
 </p>
 
-## 👋 Hi, I’m Tacitus
+## 👋 Hi, I’m Tacitus Dave
 
-I’m working toward a career as a **SOC analyst**, and I’m also a **full-stack developer** who builds websites, apps and the systems behind them. Knowing how things are built helps me think about how to protect them.
+I’m working toward a career as a **SOC analyst**, and I’m also a **Full-stack DevOps** who builds websites, apps and the systems behind them. Knowing how things are built helps me think about how to protect them.
 
 ```bash
-tacitus@soc:~$ cat now.txt
+tacitus@soc:~$ cat intro.txt
 studying   : CompTIA Network+
 practising : Wireshark, Nmap, Splunk, Burp Suite, IDA Pro
 building   : web and mobile apps
@@ -84,4 +84,4 @@ building   : web and mobile apps
 
 ---
 
-<p align="center"><b>Learning in public, one packet at a time.</b></p>
+<p align="center"><b>Learning and building, One packet at a time.</b></p>
