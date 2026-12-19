@@ -85,4 +85,3 @@ building   : web and mobile apps
 ---
 
 <p align="center"><b>Learning in public, one packet at a time.</b></p>
- C (Subsystem 3) has a fault while both subsystems are healthy.
