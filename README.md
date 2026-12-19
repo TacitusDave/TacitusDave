@@ -31,6 +31,7 @@ building   : web and mobile apps
   <img alt="IDA Pro" src="https://img.shields.io/badge/IDA_Pro-B83280?style=for-the-badge">
   <img alt="Malware analysis" src="https://img.shields.io/badge/Malware_analysis-C0392B?style=for-the-badge">
   <img alt="Reverse engineering" src="https://img.shields.io/badge/Reverse_engineering-6D28D9?style=for-the-badge">
+  <img alt="Incident Response" src="https://img.shields.io/badge/Incident_Response-DC2626?style=for-the-badge">
 </p>
 
 ## 💻 Development
